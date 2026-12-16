@@ -1,6 +1,30 @@
-# Hospital Shop
+# Hospital Shop Inventory System
 
-A cross-platform administration and point-of-sale app for a hospital shop. It manages shop products, suppliers, stock receipts, sales, cash sessions, customer credit, expenses, stock counts, reports, audit history, and user permissions. It does not include clinical/patient-care or restaurant/kitchen workflows.
+**Coursework submission**
+
+- **Student:** Thomas Okot
+- **Registration number:** 24/U/0296/GIW/PS
+- **Project:** Hospital Shop Inventory and Point-of-Sale System
+
+## Project overview
+
+A cross-platform administration and point-of-sale system for managing a hospital shop. It brings inventory, sales, cash sessions, customer credit, expenses, stock counts, reporting, audit history, and role-based permissions into one application. It is for shop operations only; it does not manage patients or provide clinical care.
+
+## Main functions
+
+- Manage products, categories, suppliers, stock receipts, stock counts, and inventory movements.
+- Process sales and quotations, record payments, manage cash sessions, customer credit, and expenses.
+- Control access by user roles and review reports, audit history, and transaction traces.
+- Use the system from a browser or Android/iOS mobile app.
+
+## Repository guide
+
+- `app/` — Expo Router mobile application.
+- `web/` — standalone browser application.
+- `backend/` — PHP REST API, database migrations, and sanitized demo database snapshot.
+- `docs/` — setup instructions, user guide, and API reference.
+
+The database uses MySQL or compatible MariaDB. Use the migrations for a fresh database, or import [`backend/demo-database.sql`](backend/demo-database.sql) into an empty database to explore the included sample records. The demo administrator is disabled; follow the setup guide to create a fresh administrator. Do not use the demo snapshot as a production database.
 
 ## Stack
 
