@@ -1,0 +1,2 @@
+ALTER TABLE sales_quotes
+    MODIFY COLUMN customer_id BIGINT UNSIGNED NULL;

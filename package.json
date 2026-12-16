@@ -1,0 +1,45 @@
+{
+  "name": "projectz",
+  "license": "0BSD",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.2",
+    "expo": "~58.0.23",
+    "expo-camera": "~58.0.14",
+    "expo-constants": "^58.0.15",
+    "expo-linking": "~58.0.16",
+    "expo-print": "~58.0.9",
+    "expo-router": "~58.0.30",
+    "expo-secure-store": "~58.0.2",
+    "expo-sharing": "~58.0.24",
+    "expo-status-bar": "~58.0.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-hook-form": "^7.62.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-web": "^0.21.4",
+    "react-router-dom": "^7.18.5",
+    "zod": "^4.1.5"
+  },
+  "scripts": {
+    "start": "expo start",
+    "api:dev": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\start-api.ps1",
+    "mobile:dev": "expo start --lan",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "web:dev": "vite --config vite.web.config.mts",
+    "web:build": "vite build --config vite.web.config.mts",
+    "typecheck": "tsc --noEmit"
+  },
+  "private": true,
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.2.1",
+    "typescript": "~6.0.3",
+    "vite": "^8.3.6"
+  }
+}
