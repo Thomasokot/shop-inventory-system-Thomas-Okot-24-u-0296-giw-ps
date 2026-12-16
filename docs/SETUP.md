@@ -17,6 +17,8 @@ XAMPP's bundled PHP version varies. Check `php -v` and `php -m`; the development
    CREATE DATABASE hospital_shop CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
    ```
 
+   Alternatively, import the sanitized demo snapshot in `backend/demo-database.sql` into an empty `hospital_shop` database instead of applying migrations. Its demo administrator is disabled and authentication/reset records are omitted; skip `migrate.php` but run `create-admin.php` below to create a fresh administrator. Do not import the snapshot and run migrations against the same database.
+
 2. Copy `backend/.env.example` to `backend/.env`. Configure `DB_HOST`, `DB_PORT`, `DB_DATABASE`, `DB_USERNAME`, and `DB_PASSWORD`. Replace `APP_KEY` with a unique random value. For the standalone React web app, set `APP_ALLOWED_ORIGIN=http://localhost:8082`.
 3. Configure `APP_WEB_URL` to the web app's base URL that recipients can open. `localhost` only works on the computer running the app; phone users need a reachable LAN URL during development or the deployed HTTPS URL. To enable self-service password recovery, configure `MAIL_HOST`, `MAIL_PORT`, `MAIL_ENCRYPTION`, `MAIL_USERNAME`, `MAIL_PASSWORD`, `MAIL_FROM_ADDRESS`, and `MAIL_FROM_NAME` for an SMTP account allowed to send mail. Use TLS or SSL with your provider, keep credentials in the ignored `backend/.env`, and never commit them. Recovery links expire after 30 minutes. Admin-assisted password reset remains available if mail delivery is not configured.
 4. Apply migrations in order and create the initial administrator:
